@@ -8,7 +8,7 @@ For the Iteration 1 submission we are handing in:
 - Inside the project folder are 3 folders called src, test and lib respectively
 
 - Inside the src folder, you will find 2 packages labeled cards and classes and a java file labeled module-info.java
-- module-info.java is required to run the project, it holds some necessary "requires" statement four our project
+- module-info.java is required to run the project, it holds some necessary "requires" statement for our project
 - The cards package holds all the files that correspond to the images of cards that we need for the GUI of the project
 - The classes package holds all the classes that are used to run the project
 - To run the project, just run the Main.java class
