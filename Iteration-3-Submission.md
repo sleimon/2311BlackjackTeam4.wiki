@@ -25,9 +25,9 @@ Team Members: Sleimon Naimi, Arya Gosavi, Roopkiran Kaur, George Yousif, Mark Fa
 - Absolutely no bugs or code smell
 
 **ITR3 Submission Info**
-All current Iteration 3 documents such as the planning document, refactor document, log and architecture sketch can be found in the MainITR3 branch or when you download the ITR3 tag zip file, it'll be in there
-All old documents from previous iterations can be found at: https://github.com/sleimon/2311BlackjackTeam4/tree/ITR2
-All code smells and bugs were resolved!
+- All current Iteration 3 documents such as the planning document, refactor document, log and architecture sketch can be found in the MainITR3 branch or when you download the ITR3 tag zip file, it'll be in there
+- All old documents from previous iterations can be found at: https://github.com/sleimon/2311BlackjackTeam4/tree/ITR2
+- All code smells and bugs were resolved!
 
 **Things That Weren't Finished**
-Multiplayer, playing with your friends
+- Multiplayer, playing with your friends
